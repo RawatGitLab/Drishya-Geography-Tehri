@@ -1,4 +1,5 @@
-DrishyaGridFS v1.0 Store geographical information from the field & visualize dynamically on multiple base maps. https://drishya-dm-almora.onrender.com/
+DrishyaGridFS v1.0 Store geographical information from the field & visualize dynamically on multiple base maps. 
+https://drishya-geography-tehri.onrender.com
 
 📌 Overview DrishyaGridFS is a web application that allows users to upload geotagged photos, store them directly in MongoDB's GridFS, and visualize them on interactive maps. It bridges the gap between field data collection and geographical visualization, making it easy to manage location-based imagery.
 
